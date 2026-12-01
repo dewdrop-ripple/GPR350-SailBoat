@@ -6,7 +6,13 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/MAP_BoatDemo.unity
-    guid: 99c9720ab356a0642a771bea13969a05
+    path: Assets/Scenes/MAP_MainMenu.unity
+    guid: 4b3491bcff350a6468101098849c7245
+  - enabled: 1
+    path: Assets/Scenes/MAP_RaceLevel.unity
+    guid: 21a4ddbf6a2e63c488b65980eb724967
+  - enabled: 1
+    path: Assets/Scenes/MAP_BeatLevel.unity
+    guid: b9ad0334d3a36844292109daf4d55863
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}

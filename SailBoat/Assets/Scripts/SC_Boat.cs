@@ -1,6 +1,8 @@
 using System.Collections.Generic;
+using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
 
 public class Boat : MonoBehaviour
 {
@@ -17,7 +19,6 @@ public class Boat : MonoBehaviour
 
     // Input
     private InputAction mBoatCW, mBoatCCW, mSailCW, mSailCCW;
-    private InputAction mLookAction;
 
     [Range(0f, 1f)][SerializeField] private float mLookSensitivity = .05f;
     [Range(0f, 90f)][SerializeField] private float mPitchLimit = 88f;
@@ -28,6 +29,11 @@ public class Boat : MonoBehaviour
     [SerializeField] private Camera mPlayerCamera;
 
     [SerializeField] private float mBoatTurnSpeed = .05f;
+
+    [SerializeField] private List<bool> mGateList = new List<bool>();
+    [SerializeField] private Canvas mWinCanvas;
+    [SerializeField] private TextMeshProUGUI mWinTextBox;
+    [SerializeField] private string mWinText;
 
 
     // ----------------------------
@@ -44,10 +50,12 @@ public class Boat : MonoBehaviour
         mBoatCCW = InputSystem.actions.FindAction("RotateBoatCCW", throwIfNotFound: true);
         mSailCW = InputSystem.actions.FindAction("RotateSailCW", throwIfNotFound: true);
         mSailCCW = InputSystem.actions.FindAction("RotateSailCCW", throwIfNotFound: true);
-        mLookAction = InputSystem.actions.FindAction("Look", throwIfNotFound: true);
 
         Cursor.lockState = CursorLockMode.Locked;
         Cursor.visible = false;
+
+        Gate[] temp = FindObjectsByType<Gate>();
+        for (int i = 0; i < temp.Length; i++) { mGateList.Add(false); }
     }
 
     private void FixedUpdate()
@@ -168,4 +176,35 @@ public class Boat : MonoBehaviour
     public Vector3[] GetHullPoints() { return mHullPoints; }
     public Vector3 GetHullSize() { return Vector3.Scale(mCollider.size, mCollider.transform.lossyScale); }
     public float GetPointArea() { return GetHullSize().x * GetHullSize().z / mHullPoints.Length; }
+
+
+    // ----------------------------
+    // GATES
+
+    private void OnTriggerEnter(Collider other)
+    {
+        Gate gate = other.GetComponent<Gate>();
+        if (!gate) { return; }
+        PassGate(gate);
+    }
+
+    private bool AllGatesCleared()
+    {
+        foreach (bool t in mGateList) { if (!t) return false; }
+        return true;
+    }
+
+    public void PassGate(Gate gate)
+    {
+        mGateList[gate.mGateNumber] = true;
+
+        if (gate.mIsStart && AllGatesCleared() && !(mWinCanvas.enabled))
+        {
+            mWinTextBox.text = mWinText;
+            mWinCanvas.enabled = true;
+
+            Cursor.lockState = CursorLockMode.None;
+            Cursor.visible = true;
+        }
+    }
 }
