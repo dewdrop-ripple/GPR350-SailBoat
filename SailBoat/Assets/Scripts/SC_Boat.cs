@@ -35,6 +35,8 @@ public class Boat : MonoBehaviour
     [SerializeField] private TextMeshProUGUI mWinTextBox;
     [SerializeField] private string mWinText;
 
+    private float mTimeElapsed = 0;
+
 
     // ----------------------------
     // BASIC DATA
@@ -56,6 +58,11 @@ public class Boat : MonoBehaviour
 
         Gate[] temp = FindObjectsByType<Gate>();
         for (int i = 0; i < temp.Length; i++) { mGateList.Add(false); }
+    }
+
+    private void Update()
+    {
+        mTimeElapsed += Time.deltaTime;
     }
 
     private void FixedUpdate()
@@ -207,4 +214,6 @@ public class Boat : MonoBehaviour
             Cursor.visible = true;
         }
     }
+
+    public float GetElapsedTime() { return mTimeElapsed; }
 }
