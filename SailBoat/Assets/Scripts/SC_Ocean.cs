@@ -17,7 +17,7 @@ public class Ocean : MonoBehaviour
     [SerializeField] private float mChoppiness = 1.5f; // higher = sharper crests
 
     private const float Gravity = 9.81f;
-    private const int Resolution = 256; // pixels per tile side
+    private const int Resolution = 1024; // pixels per tile side
     private const float SwellTile = 500f; // m, waves longer than about 4 m: they move the mesh and the boat
     private const float RippleTile = 40f; // m, shorter waves: they only change the lighting
     private const float PeakSharpness = 3.3f; // JONSWAP gamma
