@@ -1,5 +1,7 @@
-using System.Collections.Generic;
 using UnityEngine;
+
+
+// Made by Jordan
 
 public class WindManager : MonoBehaviour
 {

@@ -1,6 +1,9 @@
 using UnityEngine;
 using UnityEngine.Rendering;
 
+
+// Made by Logan
+
 // flat grid, moved by OceanSurface.shader
 [RequireComponent(typeof(MeshFilter), typeof(MeshRenderer))]
 public class OceanSurface : MonoBehaviour

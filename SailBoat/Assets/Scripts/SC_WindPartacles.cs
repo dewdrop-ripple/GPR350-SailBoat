@@ -1,5 +1,8 @@
 using UnityEngine;
 
+
+// Made by Jordan
+
 [RequireComponent(typeof(ParticleSystem))]
 public class WindParticles : MonoBehaviour
 {

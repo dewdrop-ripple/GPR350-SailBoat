@@ -1,5 +1,8 @@
 using UnityEngine;
 
+
+// Made by Jordan
+
 public class SailForce : ForceGenerator
 {
     private WindManager mWindManager;

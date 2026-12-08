@@ -1,8 +1,9 @@
 using System.Collections.Generic;
-using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
-using UnityEngine.SceneManagement;
+
+
+// Made primarily by Jordan, input system edited by logan
 
 public class Boat : MonoBehaviour
 {
@@ -20,12 +21,6 @@ public class Boat : MonoBehaviour
     // Input
     private PlayerInput mPlayerInput;
     private InputAction mBoatCW, mBoatCCW, mSailCW, mSailCCW;
-
-    [Range(0f, 1f)][SerializeField] private float mLookSensitivity = .05f;
-    [Range(0f, 90f)][SerializeField] private float mPitchLimit = 88f;
-
-    private float mPitch = 90;
-    [SerializeField] private bool mInvertY = false;
 
     [SerializeField] private Camera mPlayerCamera;
 

@@ -1,6 +1,9 @@
 using UnityEngine;
 using UnityEngine.Rendering;
 
+
+// Made by Logan
+
 // GPU ocean: wind -> JONSWAP spectrum -> inverse FFT -> displacement textures.
 // OceanSurface.shader draws them, and the boat reads the swell back with GetHeight, GetDepth and GetVelocity.
 public class Ocean : MonoBehaviour

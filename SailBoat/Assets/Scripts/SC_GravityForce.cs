@@ -1,4 +1,6 @@
-using UnityEngine;
+
+
+// Made by Logan
 
 public class GravityForce : ForceGenerator
 {

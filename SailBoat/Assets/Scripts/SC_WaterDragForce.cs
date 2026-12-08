@@ -1,5 +1,8 @@
 using UnityEngine;
 
+
+// Made by Logan
+
 public class WaterDragForce : ForceGenerator
 {
     [SerializeField] private Vector3 mDrag = new Vector3(500f, 3000f, 50f); // sideways, vertical, forward: per m^3 submerged, per m/s

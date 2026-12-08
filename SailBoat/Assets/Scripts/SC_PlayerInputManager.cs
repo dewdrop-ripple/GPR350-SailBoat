@@ -2,6 +2,8 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 using System.Collections.Generic;
 
+
+// Made by Logan
 public class SC_PlayerInputManager : MonoBehaviour
 {
     [SerializeField] private GameObject[] mPlayerPrefabs;

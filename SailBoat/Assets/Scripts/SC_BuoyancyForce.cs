@@ -1,5 +1,8 @@
 using UnityEngine;
 
+
+// Made by Logan
+
 public class BuoyancyForce : ForceGenerator
 {
     [SerializeField] private float mWaterDensity = 1025f; // kg/m^3

@@ -1,6 +1,9 @@
 using TMPro;
 using UnityEngine;
 
+
+// Made by Jordan
+
 public class HUD : MonoBehaviour
 {
     [SerializeField] private Boat mBoat;

@@ -1,6 +1,9 @@
 using TMPro;
 using UnityEngine;
 
+
+// Made by Jordan
+
 public class WinScreen : MonoBehaviour
 {
     [SerializeField] private TextMeshProUGUI mWinText;
