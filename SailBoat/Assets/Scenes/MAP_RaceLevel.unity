@@ -321,6 +321,7 @@ GameObject:
   - component: {fileID: 247007522}
   - component: {fileID: 247007521}
   - component: {fileID: 247007525}
+  - component: {fileID: 247007526}
   m_Layer: 5
   m_Name: WinGame
   m_TagString: Untagged
@@ -424,6 +425,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c53077d42d1ee3c409d81a7d118ef519, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ButtonOptions
+--- !u!114 &247007526
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 247007520}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 85a6be4581a66c14c8707d2f2f5e72a0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SC_WinScreen
+  mWinText: {fileID: 1197878406}
 --- !u!1 &252363874 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 28d318fbd0d4a1d45ba56516eb77211b, type: 3}

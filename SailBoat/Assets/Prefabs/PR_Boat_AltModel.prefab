@@ -180,6 +180,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: PR_Boat_AltModel
       objectReference: {fileID: 0}
+    - target: {fileID: 7558550253812719547, guid: 8b1668887b7e710458b282dd1d2f0f39, type: 3}
+      propertyPath: mWinText
+      value: Player 2 Wins!
+      objectReference: {fileID: 0}
     - target: {fileID: 8393881063212883920, guid: 8b1668887b7e710458b282dd1d2f0f39, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0

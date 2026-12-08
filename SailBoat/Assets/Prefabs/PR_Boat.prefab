@@ -1082,9 +1082,7 @@ MonoBehaviour:
   mPlayerCamera: {fileID: 3108356842744905251}
   mBoatTurnSpeed: 0.5
   mGateList: 
-  mWinCanvas: {fileID: 0}
-  mWinTextBox: {fileID: 0}
-  mWinText: 
+  mWinText: Player 1 Wins!
 --- !u!114 &3695515899230223656
 MonoBehaviour:
   m_ObjectHideFlags: 0

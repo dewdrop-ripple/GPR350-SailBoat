@@ -32,8 +32,8 @@ public class Boat : MonoBehaviour
     [SerializeField] private float mBoatTurnSpeed = .05f;
 
     [SerializeField] private List<bool> mGateList = new List<bool>();
-    [SerializeField] private Canvas mWinCanvas;
-    [SerializeField] private TextMeshProUGUI mWinTextBox;
+
+    private WinScreen mWinCanvas;
     [SerializeField] private string mWinText;
 
     private float mTimeElapsed = 0;
@@ -62,6 +62,8 @@ public class Boat : MonoBehaviour
 
         Gate[] temp = FindObjectsByType<Gate>();
         for (int i = 0; i < temp.Length; i++) { mGateList.Add(false); }
+
+        mWinCanvas = FindAnyObjectByType<WinScreen>();
     }
 
     private void Update()
@@ -209,10 +211,10 @@ public class Boat : MonoBehaviour
     {
         mGateList[gate.mGateNumber] = true;
 
-        if (gate.mIsStart && AllGatesCleared() && !(mWinCanvas.enabled))
+        if (gate.mIsStart && AllGatesCleared() && !(mWinCanvas.IsEnabled()))
         {
-            mWinTextBox.text = mWinText;
-            mWinCanvas.enabled = true;
+            mWinCanvas.SetText(mWinText);
+            mWinCanvas.Enable();
 
             Cursor.lockState = CursorLockMode.None;
             Cursor.visible = true;
