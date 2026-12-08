@@ -64,7 +64,7 @@
                     "path": "<Keyboard>/e",
                     "interactions": "",
                     "processors": "",
-                    "groups": ";Keyboard&Mouse",
+                    "groups": ";QEAD",
                     "action": "RotateSailCW",
                     "isComposite": false,
                     "isPartOfComposite": false
@@ -86,7 +86,7 @@
                     "path": "<Keyboard>/o",
                     "interactions": "",
                     "processors": "",
-                    "groups": "",
+                    "groups": ";UOJL",
                     "action": "RotateSailCW",
                     "isComposite": false,
                     "isPartOfComposite": false
@@ -97,7 +97,7 @@
                     "path": "<Keyboard>/q",
                     "interactions": "",
                     "processors": "",
-                    "groups": ";Keyboard&Mouse",
+                    "groups": ";QEAD",
                     "action": "RotateSailCCW",
                     "isComposite": false,
                     "isPartOfComposite": false
@@ -119,7 +119,7 @@
                     "path": "<Keyboard>/u",
                     "interactions": "",
                     "processors": "",
-                    "groups": "",
+                    "groups": ";UOJL",
                     "action": "RotateSailCCW",
                     "isComposite": false,
                     "isPartOfComposite": false
@@ -130,7 +130,7 @@
                     "path": "<Keyboard>/l",
                     "interactions": "",
                     "processors": "",
-                    "groups": ";Keyboard&Mouse",
+                    "groups": ";UOJL",
                     "action": "RotateBoatCW",
                     "isComposite": false,
                     "isPartOfComposite": false
@@ -152,7 +152,7 @@
                     "path": "<Keyboard>/d",
                     "interactions": "",
                     "processors": "",
-                    "groups": "",
+                    "groups": ";QEAD",
                     "action": "RotateBoatCW",
                     "isComposite": false,
                     "isPartOfComposite": false
@@ -163,7 +163,7 @@
                     "path": "<Keyboard>/j",
                     "interactions": "",
                     "processors": "",
-                    "groups": ";Keyboard&Mouse",
+                    "groups": ";UOJL",
                     "action": "RotateBoatCCW",
                     "isComposite": false,
                     "isPartOfComposite": false
@@ -185,7 +185,7 @@
                     "path": "<Keyboard>/a",
                     "interactions": "",
                     "processors": "",
-                    "groups": "",
+                    "groups": ";QEAD",
                     "action": "RotateBoatCCW",
                     "isComposite": false,
                     "isPartOfComposite": false
@@ -797,6 +797,28 @@
             "devices": [
                 {
                     "devicePath": "<XRController>",
+                    "isOptional": false,
+                    "isOR": false
+                }
+            ]
+        },
+        {
+            "name": "QEAD",
+            "bindingGroup": "QEAD",
+            "devices": [
+                {
+                    "devicePath": "<Keyboard>",
+                    "isOptional": false,
+                    "isOR": false
+                }
+            ]
+        },
+        {
+            "name": "UOJL",
+            "bindingGroup": "UOJL",
+            "devices": [
+                {
+                    "devicePath": "<Keyboard>",
                     "isOptional": false,
                     "isOR": false
                 }

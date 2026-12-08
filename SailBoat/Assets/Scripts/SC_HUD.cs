@@ -19,8 +19,10 @@ public class HUD : MonoBehaviour
 
     private void Update()
     {
-        float windDirection = Vector3.Angle(mBoat.GetLinearVelocity(), mWindManager.GetWind());
-        mWindIndicator.transform.localRotation = Quaternion.Euler(0, 0, windDirection);
+        Vector3 forward = mBoat.GetForwardVector();
+        forward.y = 0f;
+        float windAngle = Vector3.SignedAngle(forward, mWindManager.GetWind(), Vector3.up);
+        mWindIndicator.transform.localRotation = Quaternion.Euler(0, 0, -windAngle);
 
         float windSpeed = Mathf.FloorToInt(mBoat.GetLinearVelocity().magnitude * 4) / 4;
         mWindSpeedText.text = windSpeed.ToString() + " m/s";

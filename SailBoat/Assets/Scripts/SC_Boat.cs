@@ -18,6 +18,7 @@ public class Boat : MonoBehaviour
     [SerializeField] private List<ForceGenerator> mForces;
 
     // Input
+    private PlayerInput mPlayerInput;
     private InputAction mBoatCW, mBoatCCW, mSailCW, mSailCCW;
 
     [Range(0f, 1f)][SerializeField] private float mLookSensitivity = .05f;
@@ -48,10 +49,13 @@ public class Boat : MonoBehaviour
 
         mHullPoints = new Vector3[mPointsAcross * mPointsAlong];
 
-        mBoatCW = InputSystem.actions.FindAction("RotateBoatCW", throwIfNotFound: true);
-        mBoatCCW = InputSystem.actions.FindAction("RotateBoatCCW", throwIfNotFound: true);
-        mSailCW = InputSystem.actions.FindAction("RotateSailCW", throwIfNotFound: true);
-        mSailCCW = InputSystem.actions.FindAction("RotateSailCCW", throwIfNotFound: true);
+        mPlayerInput = GetComponent<PlayerInput>();
+        var actions = mPlayerInput.actions;
+
+        mBoatCW = actions.FindAction("RotateBoatCW", throwIfNotFound: true);
+        mBoatCCW = actions.FindAction("RotateBoatCCW", throwIfNotFound: true);
+        mSailCW = actions.FindAction("RotateSailCW", throwIfNotFound: true);
+        mSailCCW = actions.FindAction("RotateSailCCW", throwIfNotFound: true);
 
         Cursor.lockState = CursorLockMode.Locked;
         Cursor.visible = false;
