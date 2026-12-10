@@ -1134,7 +1134,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b82d196a53c9c0d43b6a2eaee62e0249, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WaterDragForce
-  mDrag: {x: 250, y: 2000, z: 10}
+  mDrag: {x: 150, y: 2000, z: 10}
 --- !u!114 &3226540220926606797
 MonoBehaviour:
   m_ObjectHideFlags: 0
