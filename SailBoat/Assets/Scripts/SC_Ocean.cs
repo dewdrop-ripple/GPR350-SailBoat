@@ -18,8 +18,8 @@ public class Ocean : MonoBehaviour
 
     private const float Gravity = 9.81f;
     private const int Resolution = 1024; // pixels per tile side
-    private const float SwellTile = 500f; // m, waves longer than about 4 m: they move the mesh and the boat
-    private const float RippleTile = 40f; // m, shorter waves: they only change the lighting
+    private const float SwellTile = 257f; // m, waves longer than about 4 m: they move the mesh and the boat
+    private const float RippleTile = 43f; // m, shorter waves: they only change the lighting
     private const float PeakSharpness = 3.3f; // JONSWAP gamma
     private const float ShortWaveFade = 0.1f; // fades waves too short for a tile to draw smoothly
     private const float WindResponseTime = 5f; // s, the sea follows the wind slowly

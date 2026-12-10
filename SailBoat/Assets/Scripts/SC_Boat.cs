@@ -15,6 +15,7 @@ public class Boat : MonoBehaviour
     [SerializeField] private int mPointsAcross = 2;
     [SerializeField] private int mPointsAlong = 4;
     private Vector3[] mHullPoints;
+    private Ocean mOcean;
 
     [SerializeField] private List<ForceGenerator> mForces;
 
@@ -43,6 +44,7 @@ public class Boat : MonoBehaviour
         mRigidbody = GetComponent<Rigidbody>();
 
         mHullPoints = new Vector3[mPointsAcross * mPointsAlong];
+        mOcean = FindAnyObjectByType<Ocean>();
 
         mPlayerInput = GetComponent<PlayerInput>();
         var actions = mPlayerInput.actions;
@@ -142,6 +144,20 @@ public class Boat : MonoBehaviour
                 mHullPoints[index] = mCollider.transform.TransformPoint(local);
                 index++;
             }
+        }
+    }
+
+    // Scene view only: blue hull points are underwater, red are above it
+    private void OnDrawGizmos()
+    {
+        if (mHullPoints == null || mOcean == null) { return; }
+
+        foreach (Vector3 point in mHullPoints)
+        {
+            if (mOcean.GetDepth(point) > 0) { Gizmos.color = Color.blue; }
+            else { Gizmos.color = Color.red; }
+
+            Gizmos.DrawSphere(point, 0.5f);
         }
     }
 
