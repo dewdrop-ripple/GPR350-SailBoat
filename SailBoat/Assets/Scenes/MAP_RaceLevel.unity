@@ -1903,7 +1903,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6195804731146458116, guid: daea282b7c281ae44a74bf6afd4949ca, type: 3}
       propertyPath: mWindMagnitude
-      value: 20
+      value: 26
       objectReference: {fileID: 0}
     - target: {fileID: 6195804731146458116, guid: daea282b7c281ae44a74bf6afd4949ca, type: 3}
       propertyPath: mWindParticles
